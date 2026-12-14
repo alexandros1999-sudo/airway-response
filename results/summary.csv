@@ -1,0 +1,10 @@
+metric,value
+threshold,1.0
+input_genes,38694.0
+tested_rows,15266.0
+selected,923.0
+stable,623.0
+stable_up,322.0
+stable_down,301.0
+total_selected,940.0
+shared,842.0
